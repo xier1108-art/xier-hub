@@ -6,7 +6,9 @@
       "description": "한글(HWP/HWPX) 파일을 PDF로 일괄 변환합니다.",
       "repo": "xier1108-art/hwptopdf",
       "folder": "HWP PDF 변환기",
-      "match": ["hwptopdf"],
+      "match": [
+        "hwptopdf"
+      ],
       "asset": "HWPtoPDF.exe",
       "requires": "LibreOffice 필요"
     },
@@ -16,8 +18,11 @@
       "description": "PDF 파일 용량을 줄입니다. 파일과 폴더를 끌어다 놓으면 일괄 처리합니다.",
       "repo": "xier1108-art/pdf-compressor",
       "folder": "PDF 압축기",
-      "match": ["pdf압축", "PDF압축기"],
-      "asset": "PDF._v….zip"
+      "match": [
+        "pdf압축",
+        "PDF압축기"
+      ],
+      "asset": "PDF-Compressor-v….zip"
     },
     {
       "id": "image-compressor",
@@ -25,8 +30,34 @@
       "description": "PNG, JPG, WebP, HEIC 등 이미지 파일을 간편하게 압축합니다.",
       "repo": "xier1108-art/image-compressor",
       "folder": "사진 압축기",
-      "match": ["사진압축", "사진압축기"],
-      "asset": "default.zip"
+      "match": [
+        "사진압축",
+        "사진압축기"
+      ],
+      "asset": "Image-Compressor-v….zip"
+    },
+    {
+      "id": "excel-to-pdf",
+      "name": "엑셀 일괄 PDF 변환기",
+      "description": "엑셀과 CSV 파일을 끌어다 놓아 한 번에 PDF로 변환합니다.",
+      "repo": "xier1108-art/excel-to-pdf",
+      "folder": "엑셀 PDF 변환기",
+      "match": [
+        "exceltopdf",
+        "ExcelToPDF"
+      ],
+      "asset": "ExcelToPDF-v….zip",
+      "requires": "Excel 또는 LibreOffice 필요"
+    },
+    {
+      "id": "gwanjae-transfer",
+      "name": "관급자재 관리전환",
+      "description": "분할납품요구서 PDF를 읽어 관리전환 양식의 입력시트를 채워줍니다.",
+      "repo": "xier1108-art/gwanjae-transfer",
+      "folder": "관급자재 관리전환",
+      "match": [],
+      "asset": "gwanjae-transfer-v….zip",
+      "requires": "Excel 필요"
     },
     {
       "id": "kedu-doc-auto",
@@ -34,7 +65,10 @@
       "description": "PDF를 끌어다 놓으면 내용을 읽어 비전자문서등록 폼을 채워줍니다.",
       "repo": "xier1108-art/kedu-doc-auto",
       "folder": "K-에듀파인 자동입력",
-      "match": ["문서접수", "비전자문서등록"],
+      "match": [
+        "문서접수",
+        "비전자문서등록"
+      ],
       "asset": "kedu-doc-auto-v…-fast.zip",
       "requires": "Anthropic API 키 필요"
     },
@@ -44,7 +78,10 @@
       "description": "xlsx 파일에서 불필요한 서식·이미지·피벗캐시를 지워 용량을 줄입니다. 셀 값과 수식은 건드리지 않습니다.",
       "repo": "xier1108-art/xlcompact",
       "folder": "엑셀 압축기",
-      "match": ["엑셀압축", "xlcompact"],
+      "match": [
+        "엑셀압축",
+        "xlcompact"
+      ],
       "asset": "xlcompact.exe"
     },
     {
@@ -53,7 +90,9 @@
       "description": "OZD 문서를 PDF로 일괄 변환합니다.",
       "repo": "xier1108-art/ozdtopdf",
       "folder": "OZD PDF 변환기",
-      "match": ["ozdtopdf"],
+      "match": [
+        "ozdtopdf"
+      ],
       "asset": "OzdToPdf.exe"
     },
     {
@@ -62,7 +101,9 @@
       "description": "★할일★ 폴더를 그룹별 목록으로 보여주는 할일 관리 프로그램입니다.",
       "repo": "xier1108-art/todo-manager",
       "folder": "할일 정리",
-      "match": ["할일정리"],
+      "match": [
+        "할일정리"
+      ],
       "asset": "_v….zip"
     },
     {
@@ -71,7 +112,9 @@
       "description": "바탕화면에 띄워두는 할일 위젯입니다.",
       "repo": "xier1108-art/todo-widget",
       "folder": "할일 위젯",
-      "match": ["할일위젯"],
+      "match": [
+        "할일위젯"
+      ],
       "asset": "todo_widget.exe"
     },
     {
@@ -80,7 +123,9 @@
       "description": "학교시설 담당 사업(계약)을 학교별 목록과 월 보기로 관리합니다.",
       "repo": "xier1108-art/damdang-manager",
       "folder": "담당사업 관리",
-      "match": ["담당사업관리"],
+      "match": [
+        "담당사업관리"
+      ],
       "asset": "damdang-manager-….exe"
     },
     {
@@ -89,7 +134,9 @@
       "description": "화면이 꺼지지 않도록 유지합니다.",
       "repo": "xier1108-art/keep-screen-on",
       "folder": "화면 안 꺼지게",
-      "match": ["화면안꺼지게"],
+      "match": [
+        "화면안꺼지게"
+      ],
       "asset": "default.exe"
     }
   ]
