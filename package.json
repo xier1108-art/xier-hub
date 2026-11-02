@@ -1,0 +1,57 @@
+{
+  "name": "xier-hub",
+  "productName": "xier hub",
+  "version": "1.1.0",
+  "description": "자작 업무 도구를 한 곳에서 실행하고 새 버전을 알려주는 앱",
+  "main": "dist-electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n VITE,ELECTRON -c blue,yellow \"vite\" \"npm:dev:electron\"",
+    "dev:electron": "npm run build:electron && cross-env NODE_ENV=development electron .",
+    "build:renderer": "tsc --noEmit -p tsconfig.json && vite build",
+    "build:preload": "tsc -p electron/tsconfig.preload.json && node -e \"require('fs').renameSync('dist-electron/preload.js','dist-electron/preload.cjs')\"",
+    "build:electron": "tsc -p electron/tsconfig.json && npm run build:preload",
+    "build": "npm run build:renderer && npm run build:electron",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p electron/tsconfig.json && tsc --noEmit -p electron/tsconfig.preload.json",
+    "gen-icon": "node scripts/gen-icon.cjs",
+    "dist": "npm run gen-icon && npm run build && electron-builder",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^33.3.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  },
+  "build": {
+    "appId": "art.xier1108.hub",
+    "productName": "xier hub",
+    "publish": null,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "catalog.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

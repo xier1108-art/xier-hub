@@ -1,0 +1,96 @@
+{
+  "apps": [
+    {
+      "id": "hwptopdf",
+      "name": "HWP → PDF 변환기",
+      "description": "한글(HWP/HWPX) 파일을 PDF로 일괄 변환합니다.",
+      "repo": "xier1108-art/hwptopdf",
+      "folder": "HWP PDF 변환기",
+      "match": ["hwptopdf"],
+      "asset": "HWPtoPDF.exe",
+      "requires": "LibreOffice 필요"
+    },
+    {
+      "id": "pdf-compressor",
+      "name": "PDF 압축기",
+      "description": "PDF 파일 용량을 줄입니다. 파일과 폴더를 끌어다 놓으면 일괄 처리합니다.",
+      "repo": "xier1108-art/pdf-compressor",
+      "folder": "PDF 압축기",
+      "match": ["pdf압축", "PDF압축기"],
+      "asset": "PDF._v….zip"
+    },
+    {
+      "id": "image-compressor",
+      "name": "사진 압축기",
+      "description": "PNG, JPG, WebP, HEIC 등 이미지 파일을 간편하게 압축합니다.",
+      "repo": "xier1108-art/image-compressor",
+      "folder": "사진 압축기",
+      "match": ["사진압축", "사진압축기"],
+      "asset": "default.zip"
+    },
+    {
+      "id": "kedu-doc-auto",
+      "name": "K-에듀파인 비전자문서등록 자동입력",
+      "description": "PDF를 끌어다 놓으면 내용을 읽어 비전자문서등록 폼을 채워줍니다.",
+      "repo": "xier1108-art/kedu-doc-auto",
+      "folder": "K-에듀파인 자동입력",
+      "match": ["문서접수", "비전자문서등록"],
+      "asset": "kedu-doc-auto-v…-fast.zip",
+      "requires": "Anthropic API 키 필요"
+    },
+    {
+      "id": "xlcompact",
+      "name": "엑셀 압축기",
+      "description": "xlsx 파일에서 불필요한 서식·이미지·피벗캐시를 지워 용량을 줄입니다. 셀 값과 수식은 건드리지 않습니다.",
+      "repo": "xier1108-art/xlcompact",
+      "folder": "엑셀 압축기",
+      "match": ["엑셀압축", "xlcompact"],
+      "asset": "xlcompact.exe"
+    },
+    {
+      "id": "ozdtopdf",
+      "name": "OZD → PDF 변환기",
+      "description": "OZD 문서를 PDF로 일괄 변환합니다.",
+      "repo": "xier1108-art/ozdtopdf",
+      "folder": "OZD PDF 변환기",
+      "match": ["ozdtopdf"],
+      "asset": "OzdToPdf.exe"
+    },
+    {
+      "id": "todo-manager",
+      "name": "할일 정리",
+      "description": "★할일★ 폴더를 그룹별 목록으로 보여주는 할일 관리 프로그램입니다.",
+      "repo": "xier1108-art/todo-manager",
+      "folder": "할일 정리",
+      "match": ["할일정리"],
+      "asset": "_v….zip"
+    },
+    {
+      "id": "todo-widget",
+      "name": "할일 위젯",
+      "description": "바탕화면에 띄워두는 할일 위젯입니다.",
+      "repo": "xier1108-art/todo-widget",
+      "folder": "할일 위젯",
+      "match": ["할일위젯"],
+      "asset": "todo_widget.exe"
+    },
+    {
+      "id": "damdang-manager",
+      "name": "담당사업 관리",
+      "description": "학교시설 담당 사업(계약)을 학교별 목록과 월 보기로 관리합니다.",
+      "repo": "xier1108-art/damdang-manager",
+      "folder": "담당사업 관리",
+      "match": ["담당사업관리"],
+      "asset": "damdang-manager-….exe"
+    },
+    {
+      "id": "keep-screen-on",
+      "name": "화면 안 꺼지게",
+      "description": "화면이 꺼지지 않도록 유지합니다.",
+      "repo": "xier1108-art/keep-screen-on",
+      "folder": "화면 안 꺼지게",
+      "match": ["화면안꺼지게"],
+      "asset": "default.exe"
+    }
+  ]
+}
