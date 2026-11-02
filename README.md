@@ -5,7 +5,7 @@ GitHub 릴리즈 페이지를 일일이 확인하지 않아도 됩니다.
 
 ## 설치
 
-[최신 릴리즈](https://github.com/xier1108-art/xier-hub/releases/latest)에서 `xier hub Setup ….exe`를 받아 실행하세요.
+[최신 릴리즈](https://github.com/xier1108-art/xier-hub/releases/latest)에서 `xier.hub.Setup.….exe`를 받아 실행하세요.
 서명되지 않은 프로그램이라 Windows가 경고할 수 있습니다. 이때는 "추가 정보 → 실행"을 누르면 됩니다.
 
 ## 사용법
