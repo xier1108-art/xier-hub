@@ -25,13 +25,13 @@
     "@types/node": "^22.10.2",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
-    "@vitejs/plugin-react": "^4.3.4",
-    "concurrently": "^9.1.2",
-    "cross-env": "^7.0.3",
-    "electron": "^33.3.1",
-    "electron-builder": "^25.1.8",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "cross-env": "^10.1.0",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
     "typescript": "^5.7.2",
-    "vite": "^6.0.7"
+    "vite": "^8.4.1"
   },
   "build": {
     "appId": "art.xier1108.hub",
@@ -53,5 +53,9 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true
     }
+  },
+  "overrides": {
+    "tar": "^8.1.4",
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.10"
   }
 }
